@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Heart, Menu, Search, ShoppingBag, User, X } from 'lucide-react';
@@ -65,7 +66,14 @@ export function Header() {
             className="relative flex items-center"
             href="/"
           >
-            <span className="text-3xl font-serif tracking-[0.2em] text-black uppercase">{brand.name}</span>
+            <Image
+              src="/hex no bg logo.png"
+              alt={`${brand.name} logo`}
+              width={160}
+              height={50}
+              className="h-10 w-auto object-contain"
+              priority
+            />
           </Link>
 
           <div className="flex items-center justify-end gap-1 md:gap-2">
